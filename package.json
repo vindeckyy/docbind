@@ -35,7 +35,7 @@
     "historical": "tsx scripts/historical.ts"
   },
   "dependencies": {
-    "ignore": "^7.0.14",
+    "ignore": "^7.0.17",
     "mdast-util-from-markdown": "^2.0.2",
     "mdast-util-gfm": "^3.1.0",
     "mdast-util-to-string": "^4.0.0",
@@ -47,8 +47,8 @@
   },
   "devDependencies": {
     "@types/mdast": "^4.0.4",
-    "@types/node": "^24.9.1",
-    "@vitest/coverage-v8": "^5.1.0",
+    "@types/node": "^24.19.4",
+    "@vitest/coverage-v8": "^5.1.2",
     "tsup": "^8.5.0",
     "tsx": "^4.20.6",
     "vitest": "^5.1.0"
